@@ -52,6 +52,12 @@
     ol.claims li:last-child{border-bottom:0}
     ol.claims li::before{content:counter(c,decimal-leading-zero);font:400 13px var(--mono);color:var(--ink-3);padding-top:8px}
 
+    ul.posts{list-style:none}
+    ul.posts li{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:14px 0;border-bottom:1px solid var(--rule)}
+    ul.posts li:last-child{border-bottom:0}
+    ul.posts time{font:400 13px var(--mono);color:var(--ink-3);padding-top:4px}
+    ul.posts .t{font-size:20px;line-height:1.35}
+    ul.posts .d{color:var(--ink-2);font-size:16px;margin-top:4px}
     .about p{margin-bottom:18px;max-width:38em}
     dl.facts{display:grid;grid-template-columns:120px 1fr;gap:8px 20px;margin-top:28px;font-size:16px}
     dl.facts dt{font:400 13px var(--mono);color:var(--ink-3);padding-top:3px}
@@ -67,16 +73,19 @@
       ol.claims li{font-size:20px;grid-template-columns:36px 1fr}
       dl.facts{grid-template-columns:1fr;gap:2px}
       dl.facts dd{margin-bottom:10px}
-      .top nav{gap:14px}
+      .top nav{gap:12px;font-size:12px}
+      .home span{display:none}
+      ul.posts li{grid-template-columns:1fr;gap:2px}
     }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header class="top">
-      <a class="home" href="#"><img src="images/icon/logo.svg?v=2" alt="">Will Hua</a>
+      <a class="home" href="#"><img src="images/icon/logo.svg?v=2" alt=""><span>Will Hua</span></a>
       <nav>
         <a href="#what">What we do</a>
+        <a href="#blog">Blog</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -106,6 +115,19 @@
         <li>Yes, we have tons of high-quality life-science LLM trajectories, benchmarks, and environments.</li>
         <li>Yes, we train specialized models like OpenDDE.</li>
       </ol>
+    </section>
+
+    <section id="blog">
+      <h2>Blog</h2>
+      <ul class="posts">
+        <li>
+          <time datetime="2026-12-02">Dec 2, 2026</time>
+          <div>
+            <a class="t" href="https://www.alphaxiv.org/abs/2612.opendde-v2">OpenDDE-v2: Closing the Loop for Recursive Learning on Biologics at Scale</a>
+            <p class="d">A 1B-parameter model for biomolecular structure prediction and binder design, with a loop that feeds high-throughput antibody screening back into training.</p>
+          </div>
+        </li>
+      </ul>
     </section>
 
     <section id="about" class="about">
